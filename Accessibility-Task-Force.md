@@ -15,4 +15,4 @@
 * Rick Johnson (Vital Source)
 * Marisa DeMeglio (DAISY)
 *     Romain Deltour (DAISY)
-
+* Bernhard Heinser (Access For All, Zurich)
