@@ -16,3 +16,4 @@
 * Marisa DeMeglio (DAISY)
 *     Romain Deltour (DAISY)
 * Bernhard Heinser (Access For All, Zurich)
+* Makoto Murata (JEPA)
