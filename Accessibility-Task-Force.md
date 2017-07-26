@@ -1,3 +1,7 @@
+## Minutes of regular meetings
+Please visit the following page for minutes of all meetings:
+https://github.com/w3c/publ-wg/wiki/Minutes-of-Accessibility-Task-Force-Con-Calls
+
 ## Participants
 * Avneesh Singh - Chair (DAISY Consortium)
 * Peter Krautzberger
