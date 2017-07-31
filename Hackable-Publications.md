@@ -5,9 +5,10 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
   * https://github.com/oreilly/couchdb-guide
 * https://serviceworke.rs/ - MIT
   * https://github.com/mozilla/serviceworker-cookbook
+* https://resilientwebdesign.com/ - CC BY-SA 4.0
+  * https://github.com/adactio/resilientwebdesign
 
 ### View Source (?)
-* https://resilientwebdesign.com/ - CC BY-SA 4.0
 * http://eloquentjavascript.net/ - CC BY-NC 3.0
 
 ### CMS Generated
