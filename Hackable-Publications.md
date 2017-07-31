@@ -6,3 +6,5 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
   * view source?
 * https://serviceworke.rs/ - MIT
   * https://github.com/mozilla/serviceworker-cookbook
+* http://eloquentjavascript.net/ - CC BY-NC 3.0
+* https://book.pressbooks.com/ - license?
