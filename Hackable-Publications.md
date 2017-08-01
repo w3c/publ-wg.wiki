@@ -6,10 +6,11 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
 * https://serviceworke.rs/ - MIT
   * https://github.com/mozilla/serviceworker-cookbook
 * https://resilientwebdesign.com/ - CC BY-SA 4.0
-  * https://github.com/adactio/resilientwebdesign
+  * https://github.com/adactio/resilientwebdesign  
 
 ### View Source (?)
 * http://eloquentjavascript.net/ - CC BY-NC 3.0
+* https://hpbn.co - CC BY-NC-ND 4.0.
 
 ### CMS Generated
 * https://book.pressbooks.com/ - license?
