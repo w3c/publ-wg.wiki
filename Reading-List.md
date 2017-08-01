@@ -1,0 +1,8 @@
+This page contains a list of (mostly W3C) documents in no particular order that may be of interest for the current status of discussions at the WG. Salt 'n pepper at taste, and update it over time…
+
+* Resource Hints (Working Draft): https://www.w3.org/TR/resource-hints/
+* Distributed and syndicated content (TAG finding): https://www.w3.org/2001/tag/doc/distributed-content/
+    * there is an [Intro blog post](https://www.w3.org/blog/TAG/2017/07/27/distributed-and-syndicated-content-whats-wrong-with-this-picture/)
+* HTML Extensions (proposed WG Note): https://w3c.github.io/html-extensions
+* Publishing and Linking on the Web (WG Note): https://www.w3.org/TR/publishing-linking/
+* Web App manifest (editors' draft): https://w3c.github.io/manifest/ 
