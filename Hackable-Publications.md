@@ -10,7 +10,8 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
 
 ### View Source (?)
 * http://eloquentjavascript.net/ - CC BY-NC 3.0
-* https://hpbn.co - CC BY-NC-ND 4.0.
+* https://hpbn.co - CC BY-NC-ND 4.0
+  * good reference, but license states "no derivatives" so we can't fork it...sadly...
 
 ### CMS Generated
 * https://theproblemofphilosophy.pressbooks.com/ - (public domain)
