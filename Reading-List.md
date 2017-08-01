@@ -6,3 +6,5 @@ This page contains a list of (mostly W3C) documents in no particular order that 
 * HTML Extensions (proposed WG Note): https://w3c.github.io/html-extensions
 * Publishing and Linking on the Web (WG Note): https://www.w3.org/TR/publishing-linking/
 * Web App manifest (editors' draft): https://w3c.github.io/manifest/ 
+* WICG Web Packaging Format (explainer): https://github.com/WICG/webpackage
+* W3CTAG's Packaging on the Web (editor's draft): https://w3ctag.github.io/packaging-on-the-web/
