@@ -1,5 +1,7 @@
 ## Requirements
 
+The requirements here outline what is necessary to provide a comprehensive reading experience for users who interact with content in a non-visual way. We must look further than a simple audio stream version of a book to meet these needs. 
+
 ### Essential requirements
 
 Organized by content type
