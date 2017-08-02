@@ -8,4 +8,6 @@ This page contains a list of (mostly W3C) documents in no particular order that 
 * Web App manifest (editors' draft): https://w3c.github.io/manifest/ 
 * WICG Web Packaging Format (explainer): https://github.com/WICG/webpackage
 * W3CTAG's Packaging on the Web (editor's draft): https://w3ctag.github.io/packaging-on-the-web/
+    * Note: this is the original draft, has been overtaken by events, namely the WICG version. 
 * Widget URI scheme (W3C Working Group Note 13 March 2012): https://www.w3.org/TR/2012/NOTE-widgets-uri-20120313/
+* Selectors and States, W3C Working Group Note: https://www.w3.org/TR/2017/NOTE-selectors-states-20170223/
