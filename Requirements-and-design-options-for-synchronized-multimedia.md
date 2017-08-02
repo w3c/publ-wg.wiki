@@ -33,6 +33,8 @@ In addition to the above applicable requirements,
 
 ### Advanced requirements
 
+Organized by content type
+
 #### Video supplemented with text transcript
 * Select a point in a text transcript to jump to that part of the video
 * Search the text of the transcript
