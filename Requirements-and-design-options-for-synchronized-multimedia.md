@@ -45,11 +45,6 @@ Organized by content type
 #### Video supplemented with descriptive audio
 
 
-
-## Technical notes
-
-* How could we reference content at the character level to support fine granularity
-
 ## Design options
 
 * Structured sync points
@@ -58,6 +53,14 @@ Organized by content type
 * Flat list of sync points
   * Use the text content to inform reading system about granularity and structure
   * May not be the best for audio-only
+* Referring to clips in timed media
+  * Start/end points (like in SMIL)
+  * Just list the start points
+  * One-liner reference with url + clip times all in one string
+* Referring to text
+  * Url + ID
+  * XPath
+  * How could we reference content at the character level to support fine granularity
 
 ## Misc. Notes
 
