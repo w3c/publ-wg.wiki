@@ -45,7 +45,17 @@ Organized by content type
 #### Video supplemented with descriptive audio
 
 
-## Design options
+## Design
+
+### Requirements
+
+The solution must
+
+* be able to be validated
+* integrate as seamlessly as possible into a WP/PWP
+* use existing web technologies as much as possible
+
+### Ideas
 
 * Structured sync points
   * Supplemental media 'overlay' has granularity and structure
