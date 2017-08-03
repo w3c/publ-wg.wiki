@@ -1,4 +1,4 @@
-Please scroll down for meeting minutes.
+Please scroll down or jump to next heading for meeting minutes.
 ## Participants
 * Avneesh Singh - Chair (DAISY Consortium)
 * Peter Krautzberger
@@ -275,6 +275,9 @@ Avneesh: We have to close the call.. Thanks to everyone.
 
 Summary of Action Items
 - Avneesh: Send email to WCAG chairs, informing about the priorities of proposals of PWG.
+
+Uncleaned minutes are at:
+http://www.w3.org/2017/08/02-pwg-a11y-minutes.html
 
 ### Notes for conference call held on July 20, 2017, at 16:00 UTC.
 Present Tzviya, Matt, Avneesh, Laudrain, Romain, CLapierre, George, Bill_Kasdorf, Mia, Jason, Daniel and Marisa.
