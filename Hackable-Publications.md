@@ -7,6 +7,7 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
   * https://github.com/mozilla/serviceworker-cookbook
 * https://resilientwebdesign.com/ - CC BY-SA 4.0
   * https://github.com/adactio/resilientwebdesign  
+  * ebook variation: https://github.com/JayPanoz/resilientwebdesign/tree/master/eBook
 
 ### View Source (?)
 * http://eloquentjavascript.net/ - CC BY-NC 3.0
