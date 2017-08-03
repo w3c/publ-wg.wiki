@@ -22,7 +22,7 @@ Please scroll down or jump to next heading for meeting minutes.
 
 
 ## Minutes of the meetings
-### Notes for conference call held on August 2, 2017, at 16:00 UTC.
+### Notes for conference call held on August 2, 2017, at 14:00 UTC.
 
 Present
 laudrain, mattg, Avneesh, clapierre, rdeltour, Bill_Kasdorf, tzviya, dkaplan3, BenSchroeter, George
