@@ -1,6 +1,6 @@
 This page contains a list of (mostly W3C) documents in no particular order that may be of interest for the current status of discussions at the WG. Salt 'n pepper at taste, and update it over time…
 
-## W3C-related Specs, Notes, Drafts
+## W3C or IETF related Specs, Notes, Drafts
 * Resource Hints (Working Draft): https://www.w3.org/TR/resource-hints/
 * Distributed and syndicated content (TAG finding): https://www.w3.org/2001/tag/doc/distributed-content/
     * there is an [Intro blog post](https://www.w3.org/blog/TAG/2017/07/27/distributed-and-syndicated-content-whats-wrong-with-this-picture/)
@@ -12,6 +12,7 @@ This page contains a list of (mostly W3C) documents in no particular order that 
     * Note: this is the original draft, has been overtaken by events, namely the WICG version. 
 * Widget URI scheme (W3C Working Group Note 13 March 2012): https://www.w3.org/TR/2012/NOTE-widgets-uri-20120313/
 * Selectors and States, W3C Working Group Note: https://www.w3.org/TR/2017/NOTE-selectors-states-20170223/
+* Identifier Link Relation IETF draft: https://tools.ietf.org/html/draft-vandesompel-identifier-00
 
 ## Other Sources of Note
 * Signposting Conventions for identification: http://signposting.org/conventions/
