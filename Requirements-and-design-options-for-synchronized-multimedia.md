@@ -110,3 +110,7 @@ https://www.w3.org/TR/ttml2/#timing-value-time-expression
 
 VTT 1:  
 https://www.w3.org/TR/webvtt1/#collect-a-webvtt-timestamp
+
+Readium 2 / Media Fragments URI:  
+https://github.com/readium/readium-2/blob/master/media-overlay/syntax.md  
+https://www.w3.org/TR/media-frags/#naming-time
