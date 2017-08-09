@@ -74,7 +74,7 @@ The solution must
 
 ## Misc. Notes
 
-Skippability:  
+### Skippability
 
 DPUB a11y:  
 https://www.w3.org/TR/dpub-accessibility/#skippability
@@ -82,7 +82,7 @@ https://www.w3.org/TR/dpub-accessibility/#skippability
 EPUB 3 Media Overlays:  
 http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#sec-skippability
 
-Escapability:  
+### Escapability
 
 DPUB a11y:  
 https://www.w3.org/TR/dpub-accessibility/#escapability
@@ -90,7 +90,7 @@ https://www.w3.org/TR/dpub-accessibility/#escapability
 EPUB 3 Media Overlays:  
 http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#sec-escabaility
 
-Time / clock values:  
+### Time / clock values
 
 EPUB 3 Media Overlays:  
 http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#app-clock-examples
