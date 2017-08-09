@@ -74,6 +74,13 @@ The solution must
 
 ## Misc. Notes
 
+There are many cases where pre-recorded audio is preferable to synthesized speech:
+* Users with cognitive disabilities who may not process TTS as well
+* Not all languages have a corresponding TTS engine
+* Allows for high production quality (professional voice actors)
+
+## References
+
 ### Skippability
 
 DPUB a11y:  
@@ -103,8 +110,3 @@ https://www.w3.org/TR/ttml2/#timing-value-time-expression
 
 VTT 1:  
 https://www.w3.org/TR/webvtt1/#collect-a-webvtt-timestamp
-
-There are many cases where pre-recorded audio is preferable to synthesized speech:
-* Users with cognitive disabilities who may not process TTS as well
-* Not all languages have a corresponding TTS engine
-* Allows for high production quality (professional voice actors)
