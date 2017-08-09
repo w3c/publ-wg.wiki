@@ -74,11 +74,35 @@ The solution must
 
 ## Misc. Notes
 
-Skippability:
+Skippability:  
+
+DPUB a11y:  
 https://www.w3.org/TR/dpub-accessibility/#skippability
 
-Escapability:
+EPUB 3 Media Overlays:  
+http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#sec-skippability
+
+Escapability:  
+
+DPUB a11y:  
 https://www.w3.org/TR/dpub-accessibility/#escapability
+
+EPUB 3 Media Overlays:  
+http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#sec-escabaility
+
+Time / clock values:  
+
+EPUB 3 Media Overlays:  
+http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#app-clock-examples
+
+SMIL 3:  
+https://www.w3.org/TR/SMIL3/smil-timing.html#q22
+
+TTML 2:  
+https://www.w3.org/TR/ttml2/#timing-value-time-expression
+
+VTT 1:  
+https://www.w3.org/TR/webvtt1/#collect-a-webvtt-timestamp
 
 There are many cases where pre-recorded audio is preferable to synthesized speech:
 * Users with cognitive disabilities who may not process TTS as well
