@@ -22,6 +22,142 @@ Please scroll down or jump to next heading for meeting minutes.
 
 
 ## Minutes of the meetings
+### Notes for conference call held on August 9, 2017, at 14:00 UTC.
+
+Present:
+Avneesh, George, Leonard, laudrain, Deborah_Kaplan, rdeltour, tzviya, mattg, Bill_Kasdorf, jasonjgw, DanielWeck, DanielWeck_
+Regrets:
+
+Chair: Avneesh 
+Scribe: George
+
+Topic: Proposal for accessibility metadata is now in WCAG 2.1 survey.
+<Avneesh> https://www.w3.org/2002/09/wbs/35422/Final_prelockdown_set/
+Avneesh: As per current status 8 people responded to the accessibility metadata survey and till now there is no objection.
+Anybody on WCAG can respond.
+George: Has jason changed his objection.
+Avneesh, it is a new proposal and he has not objected. As per discussion with Jason, he looked good with it. If there are members of this task force who are also on AG WG, please respond to the survey and help in getting it through.
+
+Topic: Navigation
+There is Extensive discussion on github. I have provided links to relevant issues. Tzviya also provided a link to WICG, there is nav element in HTML and the group is discussing to use it in a way similar to Navigation Document.
+
+Romain: There are 2 issues. 
+One is if navigation is in minimum viable manifest (MVM)
+The second is how it can be done. By Nav Doc etc.
+
+Leonard: Agree on separation of issues.
+
+Debra: distinction of MVM and WP.. my take is MVM is not the same as a min WP.
+
+<tzviya> https://github.com/w3c/wpub/issues/22#issuecomment-321218784
+Tzviya: echo Debra, adding one the work is to get to a first public draft. We know we will have open issues, but we must have a draft in October. for a 
+<Zakim> tzviya, you wanted to point out that many issues need not be addressed before FPWD
+
+Avneesh: Navigation is essential for WP but at this time we do not have clarity if it should be in manifest or outside.
+Leonard: I would like to know, what does it mean that nav is not in the manifest. Navigation is provided by author or we think that there should navigation other than that.
+Avneesh: I pointed towards Two sections in WCAG, one is 2.4.5 which talks about more than one way to navigate to content, in multiple web pages.
+the other is 2.4.7, which talks about ability to inform user about his/her reading position in multiple web pages.
+Coming to specific question about author defined navigation. I would say that author should be able to provide navigation for convenience, for example list of pages, links to notes etc. it is for convenience so it can be optional.
+But the essential navigation comes from the structure of the publication. It is the hierarchy of the publication.
+
+Debra: IS the MVM we are trying to define it 
+<tzviya> https://w3c.github.io/wpub/#terminology
+
+Romain: I have similar concern. Abstract versus concrete. We must be clear.
+... Another question is about strategy; there specifications, guidelines, and we need to determine what is our strategy.
+... Do we want to follow the web approach
+
+Matt: Addressing the confusion. When we don't have a set of features it is difficult.. the accessibility may be shifted down to the content document. Hard to define what is required is it critical. We need more clarity to answer questions.
+<DanielWeck_> (rejoined after crash)
+<Zakim> tzviya, you wanted to ask what you need clarified in Monday's meeting
+Tzviya: I hear a lot of confusion. Starting with manifest is perhaps the wrong approach.
+Debra: We don't understand what a manifest is.
+Romain:+1 to tzviya
+Tzviya: What I am hearing is that we need clarity of the function of a MVM.
+Debra: the def...is it all or a subset?
+
+Jason: a TOC is normally provided by an author, but if not provided, can a reading system provide a synthesised nav approach. it could be two different items. Content through a TOC, or the UA providing a nav approach. Those two items are distinct.
+
+Matt: Without a feature set, it is difficult define a MVM.
+
+Debra: The best thing for us to do is identify the functional requirements ... we can bring issues of navigation to the larger group.
+
+Avneesh: Perhaps a wicki can explain requirement of navigation for accessibility and we can point main group to it, but tzviya suggests it may be in discourse.
+
+Leonard: I know you may want to screw me. We want to make sure that authors have what they need, but we do not want to mandate that a WP is accessible. Not mandatory, but facilitate accessibility.
+
+Debra: Our goal should be to put forward the requirements. If the larger group would determine if accessibility is a must. It is not good use of the task force time to say that accessible is not required.
+
+Leonard:@dkaplan3 - that's a reasonable point about the group's responsibilities. The only reason that I raised it is that with respect to a "minimal viable manifest", I don't see things related to a11y as part of that.
+
+Matt: Our objective is to make sure pubs can be accessible, but we cannot mandate that
+
+Avneesh: Nothing in WP specs should make publications inaccessible. This is the objective. The task force need to work with main group to meet requirements of existing WCAG and the additional publishing specific accessibility requirements.
+
+Summary we should have a wicki page on navigation so that we can point the main group to it and it act as reference for specs development and discussions.
+
+Debra: Meanwhile I have opened a new issue.
+<dkaplan3> https://github.com/w3c/wpub/issues/24
+
+<tzviya> https://discourse.wicg.io/t/nav-type-attribute-proposal/2241/18
+navType is a proposal.there is a discussion about using ARIA or new navtypes. It is worth reading. the more number of people comment the better it is.
+Avneesh: we should participate in the discussions.
+
+Topic Title 
+<Avneesh> https://github.com/w3c/wpub/issues/20
+
+Debra: Issue 24 is a fork of title in manifest, but what are the requirements for a title in a WP, if it is needed at all.
+<tzviya> https://github.com/w3c/wpub/issues/24
+
+Debra: I believe a title should be in the WP.
+
+Avneesh: from accessibility perspective a title must be there for publication, but not sure that it should be in manifest specifically.
+
+Leonard: I would like feedback. How is the title used from an accessibility context. How is the title is expected to be used.
+
+Tzviya: there are items from WCAG that address this.
+Leonard: thnks!
+
+<BenSchroeter> regardless of where the title is declared, is it a minimum accessibility requirement that the language of the title be defined?
+
+Avneesh: title is important for discovery. It is also important for robustness. WCAG talks about it in section 2.4.2, WCAG 2.0 largely works with a single file model. We are helping to expand this to multiple documents. A title is very important for this.
+
+Debra:The EPUB Accessibility doc addresses why an entire publication needs a single title: https://github.com/w3c/wpub/issues/20#issuecomment-320743037
+
+Matt: If you create something, it should have a name. It is useful, but for accessibility we cannot answer that yet. It could be in the MVM or in the content.
+
+Debra:+1 avneesh
+laudrain: +1
+
+Summary, the A11y wants to see a title in WP, but we don't have a recommendation at this time if it is in the MVM or the first primary resource.
+
+Topic: Default reading order:
+Matt: this is the choose your own adventure.. there must be some order required, but it is dependent on the type of document.
+
+Bill K: We are talking about publications and not books. What is the proper reading order for a magazine for example. I think that if manifest has first primary resource and from there on, there is navigation, it should be ok.
+
+Daniel: Non liniar or auxiliary'. Requiring items in the spine has caused problems.
+... in Readium 2, there are a sequence of primary docs. Anything outside the spine is an Auxiliary.
+... Based on what I have seen primary docs are needed and secondary support the primary, e.g. CSS. auxiliary can also be primary.
+
+Tzviya: much action on GitHub today about secondart resources https://github.com/w3c/wpub/issues/23
+Debra: My problem with default reading order is we know primary documents are identified and the user must be able to find those primary. Navigation to get to those documents is sufficient. A reding order is not needed.
+Debra: What is vital to accessibility in this topic?
+
+Avneesh: I think that If everything is not listed in default reading order, but there is proper navigation, then it is good for accessibility. But the specs have to evolve more before we can take a position.
+
+Tzviya: the conversation is ongoing. If you have questions or confusion regarding terms, please raise them on the mailing list.
+
+Matt: let's get away from non-linear.
+
+Topic: Next Call
+We will skip next week and allow WP spec to evolve a little.
+We will meet again on August 23, at 14 UTC.
+Meanwhile we should follow Github issues and provide comments, and will work on wiki for navigation.
+
+The original uncleaned minutes are at:
+https://www.w3.org/2017/08/09-pwg-a11y-minutes.html
+
 ### Notes for conference call held on August 2, 2017, at 14:00 UTC.
 
 Present
