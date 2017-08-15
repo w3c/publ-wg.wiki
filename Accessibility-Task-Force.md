@@ -32,9 +32,12 @@ Chair: Avneesh
 Scribe: George
 
 Topic: Proposal for accessibility metadata is now in WCAG 2.1 survey.
+
 <Avneesh> https://www.w3.org/2002/09/wbs/35422/Final_prelockdown_set/
+
 Avneesh: As per current status 8 people responded to the accessibility metadata survey and till now there is no objection.
 Anybody on WCAG can respond.
+
 George: Has jason changed his objection.
 Avneesh, it is a new proposal and he has not objected. As per discussion with Jason, he looked good with it. If there are members of this task force who are also on AG WG, please respond to the survey and help in getting it through.
 
@@ -50,6 +53,7 @@ Leonard: Agree on separation of issues.
 Debra: distinction of MVM and WP.. my take is MVM is not the same as a min WP.
 
 Tzviya: https://github.com/w3c/wpub/issues/22#issuecomment-321218784
+
 Tzviya: echo Debra, adding one the work is to get to a first public draft. We know we will have open issues, but we must have a draft in October. for a 
 
 Zakim: tzviya, you wanted to point out that many issues need not be addressed before FPWD
