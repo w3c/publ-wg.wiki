@@ -49,12 +49,15 @@ Leonard: Agree on separation of issues.
 
 Debra: distinction of MVM and WP.. my take is MVM is not the same as a min WP.
 
-<tzviya> https://github.com/w3c/wpub/issues/22#issuecomment-321218784
+Tzviya: https://github.com/w3c/wpub/issues/22#issuecomment-321218784
 Tzviya: echo Debra, adding one the work is to get to a first public draft. We know we will have open issues, but we must have a draft in October. for a 
-<Zakim> tzviya, you wanted to point out that many issues need not be addressed before FPWD
+
+Zakim: tzviya, you wanted to point out that many issues need not be addressed before FPWD
 
 Avneesh: Navigation is essential for WP but at this time we do not have clarity if it should be in manifest or outside.
+
 Leonard: I would like to know, what does it mean that nav is not in the manifest. Navigation is provided by author or we think that there should navigation other than that.
+
 Avneesh: I pointed towards Two sections in WCAG, one is 2.4.5 which talks about more than one way to navigate to content, in multiple web pages.
 the other is 2.4.7, which talks about ability to inform user about his/her reading position in multiple web pages.
 Coming to specific question about author defined navigation. I would say that author should be able to provide navigation for convenience, for example list of pages, links to notes etc. it is for convenience so it can be optional.
@@ -68,12 +71,19 @@ Romain: I have similar concern. Abstract versus concrete. We must be clear.
 ... Do we want to follow the web approach
 
 Matt: Addressing the confusion. When we don't have a set of features it is difficult.. the accessibility may be shifted down to the content document. Hard to define what is required is it critical. We need more clarity to answer questions.
+
 <DanielWeck_> (rejoined after crash)
+
 <Zakim> tzviya, you wanted to ask what you need clarified in Monday's meeting
+
 Tzviya: I hear a lot of confusion. Starting with manifest is perhaps the wrong approach.
+
 Debra: We don't understand what a manifest is.
+
 Romain:+1 to tzviya
+
 Tzviya: What I am hearing is that we need clarity of the function of a MVM.
+
 Debra: the def...is it all or a subset?
 
 Jason: a TOC is normally provided by an author, but if not provided, can a reading system provide a synthesised nav approach. it could be two different items. Content through a TOC, or the UA providing a nav approach. Those two items are distinct.
@@ -101,12 +111,14 @@ Debra: Meanwhile I have opened a new issue.
 
 <tzviya> https://discourse.wicg.io/t/nav-type-attribute-proposal/2241/18
 navType is a proposal.there is a discussion about using ARIA or new navtypes. It is worth reading. the more number of people comment the better it is.
+
 Avneesh: we should participate in the discussions.
 
 Topic Title 
 <Avneesh> https://github.com/w3c/wpub/issues/20
 
 Debra: Issue 24 is a fork of title in manifest, but what are the requirements for a title in a WP, if it is needed at all.
+
 <tzviya> https://github.com/w3c/wpub/issues/24
 
 Debra: I believe a title should be in the WP.
@@ -127,6 +139,7 @@ Debra:The EPUB Accessibility doc addresses why an entire publication needs a sin
 Matt: If you create something, it should have a name. It is useful, but for accessibility we cannot answer that yet. It could be in the MVM or in the content.
 
 Debra:+1 avneesh
+
 laudrain: +1
 
 Summary, the A11y wants to see a title in WP, but we don't have a recommendation at this time if it is in the MVM or the first primary resource.
@@ -141,7 +154,9 @@ Daniel: Non liniar or auxiliary'. Requiring items in the spine has caused proble
 ... Based on what I have seen primary docs are needed and secondary support the primary, e.g. CSS. auxiliary can also be primary.
 
 Tzviya: much action on GitHub today about secondart resources https://github.com/w3c/wpub/issues/23
+
 Debra: My problem with default reading order is we know primary documents are identified and the user must be able to find those primary. Navigation to get to those documents is sufficient. A reding order is not needed.
+
 Debra: What is vital to accessibility in this topic?
 
 Avneesh: I think that If everything is not listed in default reading order, but there is proper navigation, then it is good for accessibility. But the specs have to evolve more before we can take a position.
