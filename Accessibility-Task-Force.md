@@ -96,7 +96,7 @@ Matt: Without a feature set, it is difficult define a MVM.
 
 Debra: The best thing for us to do is identify the functional requirements ... we can bring issues of navigation to the larger group.
 
-Avneesh: Perhaps a wicki can explain requirement of navigation for accessibility and we can point main group to it, but tzviya suggests it may be in discourse.
+Avneesh: Perhaps a wiki can explain requirement of navigation for accessibility and we can point main group to it, but tzviya suggests it may be in discourse.
 
 Leonard: I know you may want to screw me. We want to make sure that authors have what they need, but we do not want to mandate that a WP is accessible. Not mandatory, but facilitate accessibility.
 
@@ -108,7 +108,7 @@ Matt: Our objective is to make sure pubs can be accessible, but we cannot mandat
 
 Avneesh: Nothing in WP specs should make publications inaccessible. This is the objective. The task force need to work with main group to meet requirements of existing WCAG and the additional publishing specific accessibility requirements.
 
-Summary we should have a wicki page on navigation so that we can point the main group to it and it act as reference for specs development and discussions.
+Summary we should have a wiki page on navigation so that we can point the main group to it and it act as reference for specs development and discussions.
 
 Debra: Meanwhile I have opened a new issue.
 <dkaplan3> https://github.com/w3c/wpub/issues/24
