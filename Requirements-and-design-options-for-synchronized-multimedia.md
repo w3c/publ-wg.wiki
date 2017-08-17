@@ -12,7 +12,7 @@ The requirements here outline what is necessary to provide a comprehensive readi
 Organized by content type
 
 #### Text supplemented with pre-recorded audio narration
-* Use the navigation interface (e.g. TOC) to reach a point in a content document, and start audio playback from there
+* Use an authored navigation interface (e.g. TOC) to reach a point in a content document, and start audio playback from there
 * Move around the text content and have the audio playback keep up. E.g. 
   * Previous/next paragraph
   * Previous/next page
@@ -32,7 +32,7 @@ Organized by content type
 
 In addition to the above applicable requirements,
 
-* Use the navigation interface (e.g. TOC) to reach points in the audio stream and start playback 
+* Use an authored navigation interface (e.g. TOC) to reach points in the audio stream and start playback 
 * Navigate at finer granularity such as paragraph
 * Reading system functions such as bookmarking and annotation should continue to function
 
@@ -55,8 +55,8 @@ Organized by content type
 
 #### Video supplemented with descriptive audio
 
-* Users may navigate the video in the same manner as above (for audio)
-* Author may choose to play audio description and video simultaneously for some parts, and for other parts, instruct the reading system to automatically pause the video and play audio description, and then resume the video playback
+* Users may navigate the content via an authored navigation interface (e.g. TOC)
+* Author may choose to have audio description and video played simultaneously for some parts, and for other parts, instruct the reading system to automatically pause the video and play audio description, and then resume the video playback
 * User should be able to independently control volume and speed of both the video and audio description 
 
 ## Design
