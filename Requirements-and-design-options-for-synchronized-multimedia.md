@@ -1,44 +1,49 @@
 ## Requirements
 
-The requirements here outline what is necessary to provide a comprehensive reading experience for users who interact with content in a non-visual way. We must look further than a simple audio stream version of a book to meet these needs. 
+The requirements here outline what is necessary to provide a comprehensive reading experience for users who interact with content in a non-visual way. We must look further than a simple audio stream version of a book to meet these needs, especially regarding navigation. And, while TTS has many advantages, there are some use cases which require pre-recorded audio. E.g.
 
-### Essential requirements
+* Users with cognitive disabilities who may not process TTS as well
+* Not all languages have a corresponding TTS engine
+* Pre-recorded audio meets professional production standards (voice actors)
+
+
+### Essential Requirements
 
 Organized by content type
 
 #### Text supplemented with pre-recorded audio narration
-* Use the navigation document to reach a point in the content document, and start audio playback from there
+* Use the navigation interface (e.g. TOC) to reach a point in a content document, and start audio playback from there
 * Move around the text content and have the audio playback keep up. E.g. 
   * Previous/next paragraph
   * Previous/next page
 * Support multiple granularities of navigation, switchable on the fly by the user. E.g. 
-  * Paragraph
-  * Sentence
-  * Word or phrase
+  * Previous/next paragraph
+  * Previous/next sentence
+  * Previous/next word or phrase
 * Start playback by clicking a point mid-page
-* Speed up/slow down the audio
+* Speed up/slow down the audio while not affecting the pitch (timescale modification)
+* Navigate by time chunk (e.g. skip forward/back 10s)
 * Text chunks are highlighted in sync with the audio playback, at the chosen granularity
 * Text display keeps up with audio. E.g. start audio playback and have the pages turn automatically.
-* Selectively filter out content based on semantics ("skippability" in the DAISY world)
+* Selectively filter out content based on semantics ("skippability" in the DAISY world). Note: might there be overlap here with WP personalization?
 * Jump out of complex structures and back into the reading flow ("escapability" in the DAISY world)
 
 #### Pre-recorded audio narration only (no text document)
 
 In addition to the above applicable requirements,
 
-* Navigate using nav doc
+* Use the navigation interface (e.g. TOC) to reach points in the audio stream and start playback 
 * Navigate at finer granularity such as paragraph
 * Reading system functions such as bookmarking and annotation should continue to function
-
-
-### Advanced requirements
-
-Organized by content type
 
 #### Video supplemented with text transcript
 * Select a point in a text transcript to jump to that part of the video
 * Search the text of the transcript
+* Highlight text in transcript as video plays
 
+### Advanced Requirements
+
+Organized by content type
 
 #### Text supplemented with sign-language video
 
@@ -54,6 +59,9 @@ The solution must
 * be able to be validated
 * integrate as seamlessly as possible into a WP/PWP
 * use existing web technologies as much as possible
+* facilitate fast lookups by reading systems whenever possible. E.g. 
+  * Given a content document, find its corresponding audio quickly.
+  * Make reading options (e.g. don't read page numbers) easy to implement in audio playback
 
 ### Ideas
 
@@ -71,13 +79,6 @@ The solution must
   * Url + ID
   * XPath
   * How could we reference content at the character level to support fine granularity
-
-## Misc. Notes
-
-There are many cases where pre-recorded audio is preferable to synthesized speech:
-* Users with cognitive disabilities who may not process TTS as well
-* Not all languages have a corresponding TTS engine
-* Allows for high production quality (professional voice actors)
 
 ## References
 
