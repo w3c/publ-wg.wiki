@@ -16,10 +16,6 @@ Organized by content type
 * Move around the text content and have the audio playback keep up. E.g. 
   * Previous/next paragraph
   * Previous/next page
-* Support multiple granularities of navigation, switchable on the fly by the user. E.g. 
-  * Previous/next paragraph
-  * Previous/next sentence
-  * Previous/next word or phrase
 * Start playback by clicking a point mid-page
 * Speed up/slow down the audio while not affecting the pitch (timescale modification)
 * Navigate by time chunk (e.g. skip forward/back 10s)
@@ -44,6 +40,12 @@ In addition to the above applicable requirements,
 ### Advanced Requirements
 
 Organized by content type
+
+#### Any type of content
+* Support multiple granularities of navigation, switchable on the fly by the user. E.g. 
+  * Previous/next paragraph
+  * Previous/next sentence
+  * Previous/next word or phrase
 
 #### Text supplemented with sign-language video
 
