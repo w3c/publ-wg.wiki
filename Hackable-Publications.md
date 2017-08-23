@@ -1,6 +1,7 @@
 This is a collection of openly licensed, easily hack-able (fork-able/edit-able) publications that exist on the Web today. They are useful when exploring the distance between a "web publication" today and a (proposed) Web Publication implementation option of the future.
 
 ### Code Available
+
 * http://guide.couchdb.org/ - CC BY 3.0
   * https://github.com/oreilly/couchdb-guide
 * https://serviceworke.rs/ - MIT
