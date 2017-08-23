@@ -8,6 +8,10 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
 * https://resilientwebdesign.com/ - CC BY-SA 4.0
   * https://github.com/adactio/resilientwebdesign  
   * ebook variation: https://github.com/JayPanoz/resilientwebdesign/tree/master/eBook
+* https://www.inferentialthinking.com/
+  * https://github.com/data-8/textbook, generated with gitbook
+* https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python
+  * using jupyter notebooks
 
 ### View Source (?)
 * http://eloquentjavascript.net/ - CC BY-NC 3.0
