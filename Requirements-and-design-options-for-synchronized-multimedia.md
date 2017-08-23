@@ -19,7 +19,7 @@ Organized by content type
 * Start playback by clicking a point mid-page
 * Speed up/slow down the audio while not affecting the pitch (timescale modification)
 * Navigate by time chunk (e.g. skip forward/back 10s)
-* Text chunks are highlighted in sync with the audio playback, at the chosen granularity
+* Text chunks are highlighted in sync with the audio playback, at the authored granularity
 * Text display keeps up with audio. E.g. start audio playback and have the pages turn automatically.
 * Selectively filter out content based on semantics ("skippability" in the DAISY world). Note: might there be overlap here with WP personalization?
 * Jump out of complex structures and back into the reading flow ("escapability" in the DAISY world)
@@ -29,7 +29,7 @@ Organized by content type
 In addition to the above applicable requirements,
 
 * Use an authored navigation interface (e.g. TOC) to reach points in the audio stream and start playback 
-* Navigate at finer granularity such as paragraph
+* Navigate at the authored granularity, such as paragraph
 * Reading system functions such as bookmarking and annotation should continue to function
 
 #### Video supplemented with text transcript
