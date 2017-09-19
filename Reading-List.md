@@ -13,6 +13,8 @@ This page contains a list of (mostly W3C) documents in no particular order that 
 * Widget URI scheme (W3C Working Group Note 13 March 2012): https://www.w3.org/TR/2012/NOTE-widgets-uri-20120313/
 * Selectors and States, W3C Working Group Note: https://www.w3.org/TR/2017/NOTE-selectors-states-20170223/
 * Identifier Link Relation IETF draft: https://tools.ietf.org/html/draft-vandesompel-identifier-00
+* Timed Text Markup Language 2: https://w3c.github.io/ttml2/spec/ttml2.html
+* Web Video Text Tracks format (WebVTT): https://w3c.github.io/webvtt/
 
 ## Other Sources of Note
 * Signposting Conventions for identification: http://signposting.org/conventions/
