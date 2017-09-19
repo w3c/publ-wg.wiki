@@ -13,6 +13,8 @@ This is a collection of openly licensed, easily hack-able (fork-able/edit-able) 
   * https://github.com/data-8/textbook, generated with gitbook
 * https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python
   * using jupyter notebooks
+* https://thepaciellogroup.github.io/infusion/
+  * a documentation builder (generates static PWA), eating its own dog food
 
 ### View Source (?)
 * http://eloquentjavascript.net/ - CC BY-NC 3.0
