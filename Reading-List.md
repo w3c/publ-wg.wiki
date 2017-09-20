@@ -17,6 +17,7 @@ This page contains a list of (mostly W3C) documents in no particular order that 
 * Identifier Link Relation IETF draft: https://tools.ietf.org/html/draft-vandesompel-identifier-00
 * Timed Text Markup Language 2: https://w3c.github.io/ttml2/spec/ttml2.html
 * Web Video Text Tracks format (WebVTT): https://w3c.github.io/webvtt/
+* Web Animation: https://w3c.github.io/web-animations/ ; see also a short tutorial on MDN: https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API
 
 ## Other Sources of Note
 * Signposting Conventions for identification: http://signposting.org/conventions/
