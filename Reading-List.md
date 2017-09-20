@@ -1,5 +1,7 @@
 This page contains a list of (mostly W3C) documents in no particular order that may be of interest for the current status of discussions at the WG. Salt 'n pepper at taste, and update it over time…
 
+(See also [W3C Specs’ roadmaps](https://github.com/w3c/publ-wg/wiki/W3C-Spec-Roadmaps))
+
 ## W3C or IETF related Specs, Notes, Drafts
 * Resource Hints (Working Draft): https://www.w3.org/TR/resource-hints/
 * Distributed and syndicated content (TAG finding): https://www.w3.org/2001/tag/doc/distributed-content/
