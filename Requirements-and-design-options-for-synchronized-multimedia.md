@@ -123,6 +123,12 @@ http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#app-clock-examples
 SMIL 3:  
 https://www.w3.org/TR/SMIL3/smil-timing.html#q22
 
+SMIL Animation:
+https://www.w3.org/TR/smil-animation/
+
+Web Animations:
+https://w3c.github.io/web-animations/
+
 TTML 2:  
 https://www.w3.org/TR/ttml2/#timing-value-time-expression
 
