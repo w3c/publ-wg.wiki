@@ -32,7 +32,7 @@ In addition to the above applicable requirements,
 * Navigate at the authored granularity, such as paragraph
 * Reading system functions such as bookmarking and annotation should continue to function
 
-#### Video supplemented with text transcript
+#### Video supplemented with text transcript, standalone screenplay
 * Select a point in a text transcript to jump to that part of the video
 * Search the text of the transcript
 * Highlight text in transcript as video plays
