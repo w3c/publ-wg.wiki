@@ -123,6 +123,9 @@ http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#app-clock-examples
 SMIL 3:  
 https://www.w3.org/TR/SMIL3/smil-timing.html#q22
 
+TT:  
+https://www.w3.org/AudioVideo/TT/  
+
 TTML 2:  
 https://www.w3.org/TR/ttml2/#timing-value-time-expression
 
@@ -142,4 +145,14 @@ https://www.w3.org/TR/timesheets/
 
 Readium 2 / Media Fragments URI:  
 https://github.com/readium/readium-2/blob/master/media-overlay/syntax.md  
-https://www.w3.org/TR/media-frags/#naming-time
+https://www.w3.org/TR/media-frags/#naming-time  
+
+Web Media API (CG):  
+https://www.w3.org/community/webmediaapi/  
+
+Cloud Browser arch (note):  
+https://w3c.github.io/Web-and-TV-IG/cloud-browser-tf/  
+
+Multi Device Timing:  
+http://webtiming.github.io  
+
