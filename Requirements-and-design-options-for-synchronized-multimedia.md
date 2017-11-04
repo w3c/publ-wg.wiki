@@ -157,14 +157,19 @@ http://webtiming.github.io
 
 Also see: https://github.com/w3c/publ-a11y/wiki/Publishing-issues-for-Silver#7-media-overlays
 
-### Experiments with Readium2
+### Readium2 experimentations
 
 #### Why not just continue to use SMIL?
 
-1) SMIL is XML: implementation experience of (EPUB) reading systems tells us that XML parsing in modern and older web browsers is doable, but that there are many quirks (e.g. namespace handling) and processing overhead which may be avoided by using a format like JSON.
-2) SMIL is "complex": both EPUB3 Media Overlays and DAISY Talking Books (the historical format that preceded EPUB MO) use only a small subset of the SMIL standard, but the cognitive overhead (e.g. time / clock syntax) and lack of adoption in the Open Web Platform indicate that other solutions should be considered, particularly as there is now a broader choice of technologies for handling media / timing in web browsers (which wasn't the case at the time SMIL was chosen to fulfil the timing and synchronization requirements of audio / talking books).
-3) The convergence of publishing standards with the broader, distributed Open Web Platform offers an opportunity to define a synchronization format more geared towards (amongst other things) the HTTP client-server request-response design model. This takes us to Readium2.
+1) XML: implementation experience of (EPUB) reading systems tells us that XML parsing in modern and older web browsers is doable, but that there are many quirks (e.g. namespace handling) and processing overhead which may be avoided by using a format like JSON.
+2) Complexity: both EPUB3 Media Overlays and DAISY Talking Books (the historical format that preceded EPUB MO) use only a small subset of the SMIL standard, but the cognitive overhead (e.g. time / clock syntax) and lack of adoption in the Open Web Platform indicate that other solutions should be considered, particularly as there is now a broader choice of technologies for handling media / timing in web browsers (which wasn't the case at the time SMIL was chosen to fulfil the timing and synchronization requirements of audio / talking books).
+3) Architecture: The convergence of publishing standards with the broader, distributed Open Web Platform offers an opportunity to define a system better suited for the HTTP client-server request-response design model, and the notion of URL service endpoint.
+
+In Readium2, EPUB3 publications are ingested and translated to an internal JSON format (structurally and semantically enriched using JSON-LD) which carries information about the publication (i.e. metadata, collection of documents, resources, etc.). In addition to exposing links to static publication assets such as images, stylesheets, etc., this central "manifest" also advertises URLs via which additional services can be accessed (e.g. search, indexing, pagination, etc.). These would typically be HTTP links, decorated with well-defined metadata in order to enable discovery (`rel` and `type` properties).
+
+The Media Overlay data for the publication as a whole, or for specific documents within the publication, can be resolved using such links. The mechanism of URI Template can be used to pass parameters such as the canonical path of a publication document (so that only the Media Overlay for that particular document is returned). In other words, a client that consumes a publication for processing or rendering purposes, can issue a series of (HTTP) requests in order to incrementally access the desired data. Obviously, the content server may also implement "lazy loading" strategies to avoid unnecessary overheads. Standard HTTP caching methods can be used to optimise performance, and Readium2 server implementations (aka "streamers") generate ETag headers. Side node: HTTP prefetch headers are also emitted in order to enable eager-loading of commonly-used resources such as stylesheets and font faces.
+
+In addition to these high-level architectural concerns, Readium2's JSON-based Media Overlays format 
 
 Technical documentation:
 https://github.com/readium/readium-2/blob/master/media-overlay/syntax.md  
-
