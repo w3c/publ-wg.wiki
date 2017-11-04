@@ -162,7 +162,7 @@ Also see: https://github.com/w3c/publ-a11y/wiki/Publishing-issues-for-Silver#7-m
 #### Why not just continue to use SMIL?
 
 1) SMIL is XML: implementation experience of (EPUB) reading systems tells us that XML parsing in modern and older web browsers is doable, but that there are many quirks (e.g. namespace handling) and processing overhead which may be avoided by using a format like JSON.
-2) SMIL is "complex": both EPUB3 Media Overlays and DAISY Talking Books (the historical format that preceded EPUB MO) use only a small subset of the SMIL standard, but the cognitive overhead (e.g. time / clock syntax) and lack of adoption in the Open Web Platform indicate that other solutions should be considered, particularly as there is now a broader choice of popular media / timing -related web standards.
+2) SMIL is "complex": both EPUB3 Media Overlays and DAISY Talking Books (the historical format that preceded EPUB MO) use only a small subset of the SMIL standard, but the cognitive overhead (e.g. time / clock syntax) and lack of adoption in the Open Web Platform indicate that other solutions should be considered, particularly as there is now a broader choice of popular media / timing -related web standards (which wasn't the case at the time SMIL was chosen to fulfil the timing and synchronization requirements of audio / talking books).
 3) The convergence of publishing standards with the broader, distributed Open Web Platform offers an opportunity to define a synchronization format more geared towards (amongst other things) the HTTP client-server request-response design model. This takes us to Readium2.
 
 Technical documentation:
