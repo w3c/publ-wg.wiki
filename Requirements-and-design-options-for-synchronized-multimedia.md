@@ -183,7 +183,7 @@ In Readium2, the Media Overlays format is JSON-based, just like the central "web
 
 As in SMIL, locations within HTML documents are referenced using fragments identifiers. No change here. In fact, the very notion of "hash" (URL `#` segment) is extensible, and future revisions could add support for other audio/video/text referencing mechanisms (for example, character-level text ranges).
 
-#### Examples
+#### Example
 
 (truncated, for brevity)
 
@@ -230,6 +230,39 @@ As in SMIL, locations within HTML documents are referenced using fragments ident
             duration: 543
         },
         ...
+    ]
+}
+```
+
+```
+{
+    media-overlay: [
+        {
+            role: [
+                "section"
+            ],
+            children: [
+                {
+                    text: "OPS/chapter_001.xhtml",
+                    role: [
+                        "section",
+                        "bodymatter",
+                        "chapter"
+                    ],
+                    children: [
+                        {
+                            text: "OPS/chapter_001.xhtml#c01h01",
+                            audio: "OPS/audio/mobydick_001_002_melville.mp4#t=24.5,29.268"
+                        },
+                        {
+                            text: "OPS/chapter_001.xhtml#c01w00001",
+                            audio: "OPS/audio/mobydick_001_002_melville.mp4#t=29.268,29.441"
+                        },
+                        ...
+                    ]
+                }
+            ]
+        }
     ]
 }
 ```
