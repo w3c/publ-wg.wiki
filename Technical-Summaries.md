@@ -28,5 +28,10 @@ Closely related to whether we adopt WAM or a WAM extension is the concept of the
 ## Affordances
 It is difficult to understand the lifecycle if we don't identify what the user agent should provide to the user. We have begun to outline this in the [Affordances](https://w3c.github.io/wpub/#wp-affordances) section and on [Github](https://github.com/w3c/wpub/labels/affordances). Documenting what we expect to happen with use cases and technically will guide the way to technical specifications.
 
+## Reference
+
+- Spec for WAM https://www.w3.org/TR/appmanifest/
+- Use cases for installable web apps https://w3c-webmob.github.io/installable-webapps/
+
 ##Feedback 
 Have a comment? question? use case? concern? Contact the group on [GitHub](https://github.com/w3c/wpub) or email us at W3C Publishing Working Group <public-publ-wg@w3.org> 
