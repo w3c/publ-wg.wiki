@@ -33,5 +33,6 @@ It is difficult to understand the lifecycle if we don't identify what the user a
 - Spec for WAM https://www.w3.org/TR/appmanifest/
 - Use cases for installable web apps https://w3c-webmob.github.io/installable-webapps/
 
-##Feedback 
+
+## Feedback 
 Have a comment? question? use case? concern? Contact the group on [GitHub](https://github.com/w3c/wpub) or email us at W3C Publishing Working Group <public-publ-wg@w3.org> 
