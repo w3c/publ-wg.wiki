@@ -30,7 +30,8 @@ See also a sexier verion
 
 ## IETF 
 * Identifier Link Relation IETF draft: https://tools.ietf.org/html/draft-vandesompel-identifier-00
-* Web Linking: https://www.rfc-editor.org/rfc/rfc8288.txt
+* Web Linking: https://tools.ietf.org/html/rfc8288
+* URI Design and Ownership: https://tools.ietf.org/html/rfc7320
 
 ## Other Sources of Note
 * Signposting Conventions for identification: http://signposting.org/conventions/
