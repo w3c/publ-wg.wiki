@@ -7,3 +7,7 @@ Task Force Lead: Wendy Reid
 * Laurent Le Meur
 * Zheng Xu
 * Deborah Kaplan
+* George Kerscher
+* Marisa DeMeglio
+* Romain Deltour
+* Daniel Weck
