@@ -6,3 +6,4 @@ Task Force Lead: Wendy Reid
 * Hadrien Gardeur
 * Laurent Le Meur
 * Zheng Xu
+* Deborah Kaplan
