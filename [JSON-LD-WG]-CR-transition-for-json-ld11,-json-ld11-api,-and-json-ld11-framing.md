@@ -1,11 +1,24 @@
 # Document title, URLs, estimated publication date
-[TODO: add links]
+- JSON-LD 1.1
+    - Editor's draft: https://w3c.github.io/json-ld-syntax/
+    - Expected publication date: @@@@
+- JSON-LD 1.1 API
+    - Editor's draft: https://w3c.github.io/json-ld-api/
+    - Expected publication date: @@@@
+- JSON-LD 1.1 Framing
+    - Editor's draft: https://w3c.github.io/json-ld-framing/
+    - Expected publication date: @@@@
 
 # Abstract
-[TODO: copy the abstract of the document or link to it]
+- JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#abstract
+- JSON-LD 1.1 API: https://w3c.github.io/json-ld-api/#abstract
+- JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#abstract
 
 # Status
 [TODO: copy the status of the document or link to it]
+- JSON-LD 1.1: https://w3c.github.io/json-ld-syntax/#sotd
+- JSON-LD 1.1 API: https://w3c.github.io/json-ld-api/#sotd
+- JSON-LD 1.1 Framing: https://w3c.github.io/json-ld-framing/#sotd
 
 # Link to group's decision to request transition
 [TODO: eg minutes, CfC in GitHub, email]
@@ -14,22 +27,31 @@
 [TODO: focus on substantive changes]
 
 # Requirements satisfied
+[TODO: references to requirements]
 
 # Dependencies met (or not)
-[TODO: are your dependencies likely to change and impact your document?]
+None.
 
 # Wide Review
 [TODO: list of issues? email thread?]
 
 # Issues addressed
-[TODO: list of issues]
+- JSON-LD 1.1
+   - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/yyys74xg
+   - Same as above, but included closed issues: https://tinyurl.com/y5tgxj2u
+- JSON-LD 1.1 API
+   - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y67bemer
+   - Same as above, but included closed issues: https://tinyurl.com/y3hssblp
+- JSON-LD 1.1 Framing
+   - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y6djf6dt
+   - Same as above, but included closed issues: https://tinyurl.com/y5tgxj2u
 
 # Formal Objections
-[TODO: link to those if any]
+None.
 
 # Implementation
 [TODO: any preliminary implementation information? exit criteria? minimum CR duration?]
 
 # Patent disclosures
-[TODO: link to IPP]
+See https://www.w3.org/2004/01/pp-impl/107714/status
 
