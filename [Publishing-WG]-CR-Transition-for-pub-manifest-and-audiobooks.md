@@ -4,6 +4,7 @@
     - Expected publication date: @@@@
 - Audiobook Profile for Publication Manifest
     - Editor's draft: https://w3c.github.io/audiobooks/
+    - Expected publication date: @@@@
 
 # Abstract
 - Publication Manifest: https://w3c.github.io/pub-manifest/#abstract
@@ -29,12 +30,19 @@ JSON-LD 1.1 (on the `@direction` keyword usage)
 [TODO: list of issues? email thread?]
 
 # Issues addressed
-- Publication Manifest
-   - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/yyys74xg
-   - Same as above, but included closed issues: https://tinyurl.com/y5tgxj2u
-- Audiobook Profile for Publication Manifest
+- Publication Manifest:
+   - Open issues minus editorial or postponed: https://tinyurl.com/y38cxuhv
+   - Same as above, but including closed issues: https://tinyurl.com/y378byy6
+- Audiobook Profile for Publication Manifest:
    - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y67bemer
-   - Same as above, but included closed issues: https://tinyurl.com/y3hssblp
+   - Same as above, but including closed issues: https://tinyurl.com/yxfp7yz3
+
+Remark: the "Publication Manifest" document was originally developed in a larger framework called "Web Publications". That line of work has been discontinued, and part of the WPUB document has been re-used under the heading "Publication Manifest". The issues listed for Web Publications are listed below for completeness, because they contributed (partially) to the development of the Publication Manifest (although the really relevant issues have been transferred/copied to the pub-manifest repository):
+
+- Web Publications (see remark):
+   - Open issues minus editorial or postponed: https://tinyurl.com/yygspsdm
+   - Same as above, but including closed issues: https://tinyurl.com/y2ohwaqm
+
 
 # Formal Objections
 None.
