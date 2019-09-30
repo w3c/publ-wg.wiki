@@ -37,7 +37,7 @@ JSON-LD 1.1 (on the `@direction` keyword usage)
    - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y67bemer
    - Same as above, but including closed issues: https://tinyurl.com/yxfp7yz3
 
-Remark: the "Publication Manifest" document was originally developed in a larger framework called "Web Publications". That line of work has been discontinued, and part of the WPUB document has been re-used under the heading "Publication Manifest". The issues listed for Web Publications are listed below for completeness, because they contributed (partially) to the development of the Publication Manifest (although the really relevant issues have been transferred/copied to the pub-manifest repository):
+Remark: the "Publication Manifest" document was originally developed in a larger framework called "Web Publications". That line of work has been paused, and part of the WPUB document has been re-used under the heading "Publication Manifest". The issues listed for Web Publications are listed below for completeness, because they contributed (partially) to the development of the Publication Manifest (although the really relevant issues have been transferred/copied to the pub-manifest repository):
 
 - Web Publications (see remark):
    - Open issues minus editorial or postponed: https://tinyurl.com/yygspsdm
