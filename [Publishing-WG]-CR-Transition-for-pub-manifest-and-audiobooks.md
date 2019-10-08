@@ -27,7 +27,10 @@
 JSON-LD 1.1 (on the `@direction` keyword usage)
 
 # Wide Review
-[TODO: list of issues? email thread?]
+
+* I18N Horizontal review
+    * self review: https://github.com/w3c/pub-manifest/issues/38
+    * closure: https://github.com/w3c/pub-manifest/issues/38#issuecomment-539143527
 
 # Issues addressed
 - Publication Manifest:
