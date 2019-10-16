@@ -51,7 +51,12 @@ Remark: the "Publication Manifest" document was originally developed in a larger
 None.
 
 # Implementation
-[TODO: any preliminary implementation information? exit criteria? minimum CR duration?]
+
+## Testing Strategy for Publication Manifest and Audiobooks
+Interested implementers for Publication Manifest and Audiobooks will be provided with a test suite using the Web Platform tests model. These specifications will be testing all MUST and SHOULD statements, and for Audiobooks, there will be additional manual User Agent Behaviour tests. The Working Group will provide details for implementers on how to run the tests and assistance with any issues encountered. Implementers should log issues against the Github projects for visibility. 
+
+## Exit Criteria
+Publication Manifest and Audiobooks must have at least 2 passing tests for each feature in the specifications. For the Audiobooks User Agent Behaviours tests, all implementations should meet all of the behaviour requirements that are applicable to them. 
 
 # Patent disclosures
 See https://www.w3.org/2004/01/pp-impl/100074/status
