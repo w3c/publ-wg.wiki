@@ -45,16 +45,14 @@ Practically all the work happened on GitHub, see the separate section on issues 
 - Publication Manifest:
    - Open issues minus editorial or postponed: https://tinyurl.com/y38cxuhv
    - Same as above, but including closed issues: https://tinyurl.com/y378byy6
-- Audiobooks:
-   - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y67bemer
-   - Same as above, but including closed issues: https://tinyurl.com/yxfp7yz3
-
-Remark: the "Publication Manifest" document was originally developed in a larger framework called "Web Publications". That line of work has been paused, and part of the WPUB document has been re-used under the heading "Publication Manifest". The issues listed for Web Publications are listed below for completeness, because they contributed (partially) to the development of the Publication Manifest (although the really relevant issues have been transferred/copied to the pub-manifest repository):
-
-- Web Publications (see remark):
+   
+    Note: the Publication Manifest document was originally developed within a larger framework called "Web Publications". That line of work has been paused, but the manifest part of the document was re-used as the starting basis for Publication Manifest. The issues for Web Publications listed below are only for completeness, because they (partially) contributed to the development of the Publication Manifest (the relevant open issues were transferred to the pub-manifest repository):
    - Open issues minus editorial or postponed: https://tinyurl.com/yygspsdm
    - Same as above, but including closed issues: https://tinyurl.com/y2ohwaqm
 
+- Audiobooks:
+   - Open issues minus editorial, deferred, or transferred to best practices: https://tinyurl.com/y67bemer
+   - Same as above, but including closed issues: https://tinyurl.com/yxfp7yz3
 
 ## Formal Objections
 None.
