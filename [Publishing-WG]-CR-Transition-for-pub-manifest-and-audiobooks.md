@@ -28,13 +28,20 @@ JSON-LD 1.1 (on the `@direction` keyword usage)
 
 # Wide Review
 
+Practically all the work happened on Github, see the separate section on issues below. This included comments from outside of the Working Group
+
+## Horizontal reviews
+
+* TAG review
+    * @@@@@
 * I18N Horizontal review
     * self review: https://github.com/w3c/pub-manifest/issues/38
     * closure: https://github.com/w3c/pub-manifest/issues/38#issuecomment-539143527
 * A11y Horizontal review
+    * APA review request: https://lists.w3.org/Archives/Public/public-apa/2019Aug/0078.html
     * closure: https://lists.w3.org/Archives/Public/public-apa/2019Oct/0023.html
 
-#   addressed
+# Issues addressed
 - Publication Manifest:
    - Open issues minus editorial or postponed: https://tinyurl.com/y38cxuhv
    - Same as above, but including closed issues: https://tinyurl.com/y378byy6
