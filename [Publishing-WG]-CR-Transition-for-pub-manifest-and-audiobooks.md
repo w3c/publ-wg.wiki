@@ -18,7 +18,17 @@
 [TODO: eg minutes, CfC in GitHub, email]
 
 ## Changes
-[TODO: focus on substantive changes]
+Major changes to Publication Manifest since FPWD include:
+
+- removal of the "canonical manifest" as a json-ld representation and focus on "internal representation";
+- addition/use of "language" and "direction" keywords in the JSON-LD context for expressing the global language and direction of manifest text - `inLanguage` now only identifies the language(s) of the content;
+- clarification of how the base URL for the manifest is obtained;
+- a significant rewrite of the manifest processing algorithm to use the Infra specification language and data types;
+- move of WebIDL representation of the internal representation to an informative appendix;
+- the addition of the `alternative` property to provide alternative media representations of resources;
+- the addition of the required `conformsTo` property to identify the profile a manifest conforms to;
+
+A list of all changes to Publication Manifest since FPWD is available at: https://github.com/w3c/pub-manifest/commits/master
 
 ## Requirements Satisfied
 [TODO: references to requirements]
