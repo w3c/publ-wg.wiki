@@ -34,7 +34,7 @@ A list of all changes to Publication Manifest since FPWD is available at: https:
 
 The Publication Manifest specification partially meets the original objective of defining Web Publications. Work on Web Publications was suspended due to a lack of interest at this time from publishers, plus significant differences of opinion in terms of how they are expected to function on the web and in browsers. The group generally agreed on the manifest format for expressing information about publications, however, so driving Publication Manifest forward puts a stake in the ground for returning to Web Publications while also enabling the creation of other formats for which there is more interest (audiobooks). Defining a common manifest format also aids in future interoperability, which was another goal of Web Publications. The Publication Manifest format is also largely translatable to and from the EPUB 3 Package Document, so this provides a potential future pathway for an EPUB 4, another goal of Web Publications.
 
-In terms of the [Use Cases and Requirements for Web Publications](https://www.w3.org/TR/pwp-ucr/), Publication Manifest satisfies the following manifest-based requirements.
+See also the [review](https://github.com/w3c/publ-wg/wiki/Publication-Manifest-Use-Case-Requirements-Review) of how the Publication Manifest specification meets the original [Use Cases and Requirements for Web Publications](https://www.w3.org/TR/pwp-ucr/).
 
 ## Dependencies Met (or not)
 JSON-LD 1.1 (on the `@direction` keyword usage)
