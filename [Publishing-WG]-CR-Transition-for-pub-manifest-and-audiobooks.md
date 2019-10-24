@@ -21,7 +21,7 @@
 Major changes to Publication Manifest since FPWD include:
 
 - removal of the "canonical manifest" as a json-ld representation, with focus now on the "internal representation" (emphasize that the internal representation can be in any language);
-- addition/use of "language" and "direction" keywords in the JSON-LD context for expressing the global language and direction of manifest text (also for local overrides) - `inLanguage` now only identifies the language(s) of the content;
+- addition/use of `language` and `direction` keywords in the JSON-LD context for expressing the global language and direction of manifest text (also for local overrides) - `inLanguage` now only identifies the language(s) of the content;
 - clarifications to how the base URL for the manifest is obtained;
 - a significant rewrite of the manifest processing algorithm to use the Infra specification language and data types;
 - moved the WebIDL representation of the internal representation to an informative appendix, as it is a representation of the final data not a requirement to produce;
