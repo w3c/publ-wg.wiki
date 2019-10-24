@@ -2,36 +2,36 @@ This page details how the Publication Manifest specification compares against ea
 
 - **[Req 1.](https://www.w3.org/TR/pwp-ucr/#r_owp) Make use of OWP features** - The manifest is serialized using JSON-LD and is grounded in the schema.org vocabulary, both common web technologies. The use of these technologies is also intended to simplify SEO, as the manifest metadata can be harvested by web crawlers.
 - **[Req 2.](https://www.w3.org/TR/pwp-ucr/#r_horizdep) Horizontal dependencies** - The Publication Manifest specification has passed accessibility, internationalization, and privacy and security reviews.
-- **[Req 3.](https://www.w3.org/TR/pwp-ucr/#r_escalating-trust) Escalating trust - Not applicable.
+- **[Req 3.](https://www.w3.org/TR/pwp-ucr/#r_escalating-trust) Escalating trust** - Not applicable.
 - **[Req 4.](https://www.w3.org/TR/pwp-ucr/#r_uid) Identification of publication** - The manifest includes a canonical identifier field for uniquely identifying a publication. This identifier should resolve to the publication when the publication is available online.
 - **[Req 5.](https://www.w3.org/TR/pwp-ucr/#r_identify-const-resources) Identification of resources** - The manifest uses a reading order and resources list to identify all the resources that are within the bounds of a publication. A separate links field for non-essential resources is also provided.
 - **[Req 6.](https://www.w3.org/TR/pwp-ucr/#r_manifest-metadata) Technical and descriptive metadata** - The publication manifest defines both a set of descriptive properties (title, creators, publication dates, etc.) and structural metadata (reading order, resources and links) for describing publications.
 - **[Req 7.](https://www.w3.org/TR/pwp-ucr/#r_const-res) Resource discoverability and importance** - All resources of a publication are easily retrieved from a manifest. The importance of resource is differentiated based on whether they are in the reading order and resource list (necessary for rendering the publication) or in the links section (supplementary).
 - **[Req 8.](https://www.w3.org/TR/pwp-ucr/#r_reading-order) Default reading order** - The reading order defines the author's preferred sequencing of content.
 - **[Req 9.](https://www.w3.org/TR/pwp-ucr/#r_toc) Table of contents** - The manifest allows the resource containing the table of contents to be identified through the use of the `contents` relation. A recommended format for expressing tables of contents in HTML is also provided.
-- **[Req 10.](https://www.w3.org/TR/pwp-ucr/#r_player-nav) ** - Not applicable.
-- **[Req. 11](https://www.w3.org/TR/pwp-ucr/#r_random-access) Random access** - Some features described are supported, such as identifying previews and adding labels for resources.
+- **[Req 10.](https://www.w3.org/TR/pwp-ucr/#r_player-nav) Navigate to time-based locations** - Not applicable.
+- **[Req 11.](https://www.w3.org/TR/pwp-ucr/#r_random-access) Random access** - Some features described are supported, such as identifying previews and adding labels for resources. Others were never brought into scope - multiple reading orders and language of resources. These could be supported, however.
 - **[Req 12.](https://www.w3.org/TR/pwp-ucr/#r_print-page) Print page locations** - The manifest allows a page list to be discovered by the `rel` value `pagelist`.
 - **[Req 13.](https://www.w3.org/TR/pwp-ucr/#r_alt-mods) Mixed media** - The manifest allows publication resources of any type to be defined. It is only at the profile level that restrictions get placed on the content (e.g., audiobooks).
 - **[Req 14.](https://www.w3.org/TR/pwp-ucr/#r_time) Synchronized media** - The manifest is intended to work with output of the synchronized media community group. The addition of the `alternate` keyword was done for this purpose, for example.
 - **[Req 15.](https://www.w3.org/TR/pwp-ucr/#r_extdata) Data resources** - The publication manifest does not restrict the types of resources that can be included in a publication.
-- **[Req 16.](https://www.w3.org/TR/pwp-ucr/#r_protection) ** - Not applicable.
-- **[Req 17.](https://www.w3.org/TR/pwp-ucr/#r_pwp) ** - Not applicable.
-- **[Req 18.](https://www.w3.org/TR/pwp-ucr/#r_pwp-links) ** - Not applicable.
-- **[Req 19.](https://www.w3.org/TR/pwp-ucr/#r_check-origin) ** - Not applicable.
-- **[Req 20.](https://www.w3.org/TR/pwp-ucr/#r_check-integrity) ** - Not applicable.
-- **[Req 21.](https://www.w3.org/TR/pwp-ucr/#r_player) ** - Not applicable.
-- **[Req 22.](https://www.w3.org/TR/pwp-ucr/#r_skip-by-increment) ** - Not applicable.
+- **[Req 16.](https://www.w3.org/TR/pwp-ucr/#r_protection) Access control/write protection** - Not applicable.
+- **[Req 17.](https://www.w3.org/TR/pwp-ucr/#r_pwp) Package content as a single file** - Not applicable.
+- **[Req 18.](https://www.w3.org/TR/pwp-ucr/#r_pwp-links) Identify origin of packaged resources** - Not applicable.
+- **[Req 19.](https://www.w3.org/TR/pwp-ucr/#r_check-origin) Package origin** - Not applicable.
+- **[Req 20.](https://www.w3.org/TR/pwp-ucr/#r_check-integrity) Prevent tampering with package** - Not applicable.
+- **[Req 21.](https://www.w3.org/TR/pwp-ucr/#r_player) Accessible player interface** - Not applicable.
+- **[Req 22.](https://www.w3.org/TR/pwp-ucr/#r_skip-by-increment) Skip by segments of time** - Not applicable.
 - **[Req 23.](https://www.w3.org/TR/pwp-ucr/#r_duration) Publication and resource durations** - The manifest includes both a general `duration` property for the overall duration of a publication, and a `length` property to express the duration of each property.
-- **[Req 24.](https://www.w3.org/TR/pwp-ucr/#r_progresssion) ** - Not applicable.
-- **[Req 25.](https://www.w3.org/TR/pwp-ucr/#r_reading-state) ** - Not applicable.
-- **[Req 26.](https://www.w3.org/TR/pwp-ucr/#r_movement) ** - Not applicable.
-- **[Req 27.](https://www.w3.org/TR/pwp-ucr/#r_offline) ** - Not applicable.
-- **[Req 28.](https://www.w3.org/TR/pwp-ucr/#r_streaming) Offlining resources** - The manifest provides sufficient information about the resources of a publication to allow a user agent to bring it offline.
-- **[Req 29.](https://www.w3.org/TR/pwp-ucr/#r_p13n) ** - Not applicable.
-- **[Req 30.](https://www.w3.org/TR/pwp-ucr/#r_non-wp-ua) ** - Not applicable.
-- **[Req 31.](https://www.w3.org/TR/pwp-ucr/#r_pwp-distro) ** - Not applicable.
-- **[Req 32.](https://www.w3.org/TR/pwp-ucr/#r_pwp-process) ** - Not applicable.
+- **[Req 24.](https://www.w3.org/TR/pwp-ucr/#r_progresssion) Save and resume current location** - Not applicable.
+- **[Req 25.](https://www.w3.org/TR/pwp-ucr/#r_reading-state) Leave and return to position** - Not applicable.
+- **[Req 26.](https://www.w3.org/TR/pwp-ucr/#r_movement) Provide paginated view** - Not applicable.
+- **[Req 27.](https://www.w3.org/TR/pwp-ucr/#r_offline) Offline automatically** - Not applicable.
+- **[Req 28.](https://www.w3.org/TR/pwp-ucr/#r_streaming) Offline resources** - The manifest provides sufficient information about the resources of a publication to allow a user agent to bring it offline.
+- **[Req 29.](https://www.w3.org/TR/pwp-ucr/#r_p13n) Personalize the reading experience** - Not applicable.
+- **[Req 30.](https://www.w3.org/TR/pwp-ucr/#r_non-wp-ua) Read in vanilla browser** - Not applicable.
+- **[Req 31.](https://www.w3.org/TR/pwp-ucr/#r_pwp-distro) Distribution doesn't change publication** - Not applicable.
+- **[Req 32.](https://www.w3.org/TR/pwp-ucr/#r_pwp-process) Distribution compatible with user expectations** - Not applicable.
 - **[Req 33.](https://www.w3.org/TR/pwp-ucr/#r_archmetadata) Discover descriptive metadata** - The `rel` attribute can be used to identify resources that contain metadata records.
 - **[Req 34.](https://www.w3.org/TR/pwp-ucr/#r_component-change) Discover changes to resources** - To determine if resources have been added or removed, the reading order and resource list of two versions of a manifest can be compared.
 
