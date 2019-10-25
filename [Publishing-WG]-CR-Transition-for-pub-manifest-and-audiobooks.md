@@ -53,6 +53,9 @@ Practically all the work happened on GitHub, see the separate section on issues 
 * A11y Horizontal review
     * APA review request: https://lists.w3.org/Archives/Public/public-apa/2019Aug/0078.html
     * closure: https://lists.w3.org/Archives/Public/public-apa/2019Oct/0023.html
+* PING Review
+    * self review: https://github.com/w3c/pub-manifest/issues/61
+    * closure: https://lists.w3.org/Archives/Group/group-publ-wg-chairs/2019Oct/0020.html
 
 ## Issues Addressed
 - Publication Manifest:
