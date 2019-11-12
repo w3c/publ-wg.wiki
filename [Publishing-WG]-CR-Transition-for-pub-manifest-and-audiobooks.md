@@ -92,7 +92,6 @@ The following institutions have already expressed their interest in implementing
 
 There are also two experimental implementations (one in [javascript](https://github.com/w3c/pub-manifest/tree/master/experiments/manifest-to-internal-processor) and the other in [typescript](https://github.com/iherman/PubManifest)) that have been used to "test" the specification. Some more rigorous testing is still to come.
 
-The [Manifest Processing Algorithm](https://w3c.github.io/pub-manifest/#manifest-processing) has also been tested by two 
 
 ## Patent Disclosures
 See https://www.w3.org/2004/01/pp-impl/100074/status
