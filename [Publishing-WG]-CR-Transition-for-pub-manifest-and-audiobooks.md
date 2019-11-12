@@ -36,8 +36,8 @@ The Publication Manifest specification partially meets the original objective of
 
 See also the [use case review](https://github.com/w3c/publ-wg/wiki/Publication-Manifest-Use-Case-Requirements-Review) for how the Publication Manifest specification matches up to the original requirements for Web Publications.
 
-## Dependencies Met (or not)
-JSON-LD 1.1 (on the `@direction` keyword usage)
+## Dependencies Met
+JSON-LD 1.1 (on the `@direction` keyword usage). The latest JSON-LD 1.1 document (to be in CR soon) introduces this feature and the Publication Manifest depends on it.
 
 ## Wide Review
 
