@@ -32,7 +32,7 @@ A list of all changes to Publication Manifest since FPWD is available at: https:
 
 ## Requirements Satisfied
 
-The Publication Manifest specification partially meets the original objective of defining Web Publications. Work on Web Publications was suspended due to a lack of interest at this time from publishers, plus significant differences of opinion in terms of how they are expected to function on the web and in browsers. The group generally agreed on the manifest format for expressing information about publications, however, so driving Publication Manifest forward puts a stake in the ground for returning to Web Publications while also enabling the creation of other formats for which there is more interest (audiobooks). Defining a common manifest format also aids in future interoperability, which was another goal of Web Publications. The Publication Manifest format is also largely translatable to and from the EPUB 3 Package Document, so this provides a potential future pathway for an EPUB 4, another goal of Web Publications.
+The Publication Manifest specification partially meets the original objective of defining Web Publications. Work on Web Publications was suspended due to a lack of interest at this time from publishers, plus significant differences of opinion in terms of how they are expected to function on the web and in browsers. The group generally agreed on the manifest format for expressing information about publications, however, so driving Publication Manifest forward puts a stake in the ground for returning to Web Publications while also enabling the creation of other formats for which there is more interest (audiobooks). Defining a common manifest format also aids in future interoperability, which was another goal of Web Publications. The Publication Manifest format is also largely translatable to and from the EPUB 3 Package Document, so this provides a potential future pathway for a next iteration of EPUB. 
 
 See also the [use case review](https://github.com/w3c/publ-wg/wiki/Publication-Manifest-Use-Case-Requirements-Review) for how the Publication Manifest specification matches up to the original requirements for Web Publications.
 
@@ -46,7 +46,8 @@ Practically all the work happened on GitHub, see the separate section on issues 
 ### Horizontal Reviews
 
 * TAG Review
-    * @@@@@
+    * Tag request: https://github.com/w3ctag/design-reviews/issues/344
+    * Although it was never formally closed by the TAG, the issues raised during the discussions (mostly around the usage of WebIDL) were taken care of in the final version (essentially: the algorithms and terminology have been reshaped following the WHATWG Infra standard, and the WebIDL specification is just an illustrative, non-normative appendix, not used in the spec part)
 * I18N Horizontal review
     * self review: https://github.com/w3c/pub-manifest/issues/38
     * closure: https://github.com/w3c/pub-manifest/issues/38#issuecomment-539143527
@@ -76,15 +77,22 @@ None.
 ## Implementation
 
 ### Testing Strategy for Publication Manifest and Audiobooks
-Interested implementers for Publication Manifest and Audiobooks will be provided with a test suite using the Web Platform tests model. These specifications will be testing all MUST and SHOULD statements, and for Audiobooks, there will be additional manual User Agent Behaviour tests. The Working Group will provide details for implementers on how to run the tests and assistance with any issues encountered. Implementers should log issues against the Github projects for visibility.
+Interested implementers for Publication Manifest and Audiobooks will be provided with a test suite using the Web Platform tests model. These specifications will be testing all MUST and SHOULD statements, and for Audiobooks, there will be additional manual User Agent Behavior tests. The Working Group will provide details for implementers on how to run the tests and assistance with any issues encountered. Implementers should log issues against the Github projects for visibility.
 
 As Publication Manifest is largely a vocabulary of terms, a comparison of the vocabulary to the structures and metadata of the EPUB 3 Package Document will also be carried out. This comparison is intended to show that there is already real-world precedent in publishing for the information included in the manifest, and a pathway for translating EPUB content (and vice versa).
 
 Additionally, implementations will need to show that they are capable of ingesting and transforming a manifest into an internal representation using the algorithm defined in the Publication Manifest document. These transforms ensure that any authoring conveniences used in the authored manifest are normalized and sanitized, and result in a predictable data structure.
 
 ### Exit Criteria
-Publication Manifest and Audiobooks must have at least 2 passing tests for each feature in the specifications. For the Audiobooks User Agent Behaviours tests, all implementations should meet all of the behaviour requirements that are applicable to them. 
+Publication Manifest and Audiobooks must have at least 2 passing tests for each feature in the specifications. For the Audiobooks User Agent Behaviors tests, all implementations should meet all of the behavior requirements that are applicable to them. 
+
+### Potential Implementations
+
+The following institutions have already expressed their interest in implementing an audiobook reader: Colibrio, EDRLab, Rakuten/Kobo, Google, Blackstone Audio. Two out of those (Colibrio and EDRLab) already have a running prototype.
+
+There are also two experimental implementations (one in [javascript](https://github.com/w3c/pub-manifest/tree/master/experiments/manifest-to-internal-processor) and the other in [typescript](https://github.com/iherman/PubManifest)) that have been used to "test" the specification. Some more rigorous testing is still to come.
+
+The [Manifest Processing Algorithm](https://w3c.github.io/pub-manifest/#manifest-processing) has also been tested by two 
 
 ## Patent Disclosures
 See https://www.w3.org/2004/01/pp-impl/100074/status
-
