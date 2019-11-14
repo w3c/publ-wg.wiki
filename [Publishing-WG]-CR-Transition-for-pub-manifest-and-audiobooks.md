@@ -88,7 +88,7 @@ Publication Manifest and Audiobooks must have at least 2 passing tests for each 
 
 ### Potential Implementations
 
-The following institutions have already expressed their interest in implementing an audiobook reader: Colibrio, EDRLab, Rakuten/Kobo, Google, Blackstone Audio. Two out of those (Colibrio and EDRLab) already have a running prototype.
+The following institutions have already expressed their interest in implementing an audiobook reader: Colibrio, EDRLab, Rakuten/Kobo, Google, Blackstone Publishing. Two out of those (Colibrio and EDRLab) already have a running prototype.
 
 There are also two experimental implementations (one in [javascript](https://github.com/w3c/pub-manifest/tree/master/experiments/manifest-to-internal-processor) and the other in [typescript](https://github.com/iherman/PubManifest)) that have been used to "test" the specification. Some more rigorous testing is still to come.
 
