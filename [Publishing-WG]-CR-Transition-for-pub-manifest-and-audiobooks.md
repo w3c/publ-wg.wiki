@@ -1,10 +1,10 @@
 ## Document title, URLs, estimated publication date
 - Publication Manifest
     - Editor's draft: https://w3c.github.io/pub-manifest/
-    - Expected publication date: @@@@
+    - Expected publication date: 2019-12-05
 - Audiobooks
     - Editor's draft: https://w3c.github.io/audiobooks/
-    - Expected publication date: @@@@
+    - Expected publication date: 2019-12-05
 
 ## Abstract
 - Publication Manifest: https://w3c.github.io/pub-manifest/#abstract
@@ -15,7 +15,12 @@
 - Audiobooks: https://w3c.github.io/audiobooks/#sotd
 
 ## Link to group's decision to request transition
-[TODO: eg minutes, CfC in GitHub, email]
+
+Resolution at[1], based on a CfC by email, started at [2] 
+
+
+1. https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2019/2019-11-18-pwg.html#resolution3
+2. https://lists.w3.org/Archives/Public/public-publ-wg/2019Nov/0009.html
 
 ## Changes
 Major changes to Publication Manifest since FPWD include:
