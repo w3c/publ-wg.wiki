@@ -1,7 +1,7 @@
 # Document title, URLs, estimated publication date
 
 - Title: Lightweight Packaging Format (LPF)
-- Editors draft: https://w3c.github.io/lpf/
+- Editors draft: https://w3c.github.io/lpf/?specStatus=WG-NOTE&publishDate=2019-12-05
 - Short name: lpf
 - Estimated publication date: 2019-12-05
 
@@ -10,11 +10,11 @@ Note: the publication date should be synchronized with the publication of the CR
 
 # Abstract
 
-See: https://w3c.github.io/lpf/?specStatus=WG-NOTE#abstract
+See: https://w3c.github.io/lpf/?specStatus=WG-NOTE&publishDate=2019-12-05#abstract
 
 # Status
 
-See: https://w3c.github.io/lpf/?specStatus=WG-NOTE#status
+See: https://w3c.github.io/lpf/?specStatus=WG-NOTE&publishDate=2019-12-05#sotd
 
 # Is it a delta specification intended to become a W3C Recommendation?
 
