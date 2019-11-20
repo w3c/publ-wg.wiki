@@ -1,18 +1,18 @@
 ## Document title, URLs, estimated publication date
 - Publication Manifest
-    - Editor's draft: https://w3c.github.io/pub-manifest/
+    - Editor's draft: https://w3c.github.io/pub-manifest/?specStatus=CR&publishDate=2019-12-05
     - Expected publication date: 2019-12-05
 - Audiobooks
-    - Editor's draft: https://w3c.github.io/audiobooks/
+    - Editor's draft: https://w3c.github.io/audiobooks/?specStatus=CR&publishDate=2019-12-05
     - Expected publication date: 2019-12-05
 
 ## Abstract
-- Publication Manifest: https://w3c.github.io/pub-manifest/#abstract
-- Audiobooks: https://w3c.github.io/audiobooks/#abstract
+- Publication Manifest: https://w3c.github.io/pub-manifest/?specStatus=CR&publishDate=2019-12-05#abstract
+- Audiobooks: https://w3c.github.io/audiobooks/?specStatus=CR&publishDate=2019-12-05#abstract
 
 ## Status
-- Publication Manifest: https://w3c.github.io/pub-manifest/#sotd
-- Audiobooks: https://w3c.github.io/audiobooks/#sotd
+- Publication Manifest: https://w3c.github.io/pub-manifest/?specStatus=CR&publishDate=2019-12-05#sotd
+- Audiobooks: https://w3c.github.io/audiobooks/?specStatus=CR&publishDate=2019-12-05#sotd
 
 ## Link to group's decision to request transition
 
