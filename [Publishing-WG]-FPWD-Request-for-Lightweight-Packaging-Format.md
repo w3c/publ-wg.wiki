@@ -10,11 +10,11 @@ Note: the publication date should be synchronized with the publication of the CR
 
 # Abstract
 
-See: https://w3c.github.io/lpf/#abstract
+See: https://w3c.github.io/lpf/?specStatus=WG-NOTE#abstract
 
 # Status
 
-See: https://w3c.github.io/lpf/#status
+See: https://w3c.github.io/lpf/?specStatus=WG-NOTE#status
 
 # Is it a delta specification intended to become a W3C Recommendation?
 
