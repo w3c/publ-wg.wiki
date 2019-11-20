@@ -5,7 +5,7 @@
 - Short name: lpf
 - Estimated publication date: 2019-12-05
 
-Note: the publication date should be synchronized with the publication of the CR for Publication Manifest and Audiobooks (subject to a separate transition request, issue #XXX)
+Note: the publication date should be synchronized with the publication of the CR for Publication Manifest and Audiobooks (subject to a separate transition request, issue https://github.com/w3c/transitions/issues/190)
 
 
 # Abstract
@@ -29,5 +29,5 @@ Resolution at[1], based on a CfC by email, started at [2]
 
 # Information about implementations known to the Working Group
 
-Planned implementations for the Publication Manifest and Audiobooks will probably implement this as well. See #XXX for further details.
+Planned implementations for the Publication Manifest and Audiobooks will probably implement this as well. See https://github.com/w3c/transitions/issues/190 for further details.
 
